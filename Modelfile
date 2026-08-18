@@ -1,0 +1,5 @@
+FROM /tmp/model.gguf
+TEMPLATE "{{ .Prompt }}"
+PARAMETER num_predict 200
+PARAMETER temperature 0.8
+PARAMETER top_k 50

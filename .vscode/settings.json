@@ -1,0 +1,6 @@
+{
+  // Terminal venv auto-activation is now disabled globally in
+  // ~/.config/Code/User/settings.json (python.terminal.activateEnvironment +
+  // python-envs.terminal.autoActivationType). direnv handles this project's
+  // venv via .envrc, so nothing project-specific is needed here.
+}
